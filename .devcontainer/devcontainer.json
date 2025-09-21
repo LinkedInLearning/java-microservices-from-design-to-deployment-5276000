@@ -6,8 +6,9 @@
 			"version": "21",
 			"installMaven": "false",
 			"mavenVersion": "3.8.6",
-			"installGradle": "false"
-		}
+			"installGradle": "false",
+		},
+        "ghcr.io/devcontainers/features/docker-in-docker:2.1.0": {}
 	},
 	// Configure tool-specific properties.
 	"customizations": {
