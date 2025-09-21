@@ -1,11 +1,9 @@
-package com.example.order_service;
+package com.example;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
 @Entity
+@Table(name = "orders")
 public class Order {
 
     @Id
@@ -15,14 +13,6 @@ public class Order {
     private Long userId;
 
     private String item;
-
-    public Order() {
-    }
-
-    public Order(Long userId, String name) {
-        this.userId = userId;
-        this.item = name;
-    }
 
     public Long getId() {
         return id;
