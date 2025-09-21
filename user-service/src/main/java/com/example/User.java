@@ -1,4 +1,4 @@
-package com.example.user_service;
+package com.example;
 
 import jakarta.persistence.*;
 
@@ -8,13 +8,9 @@ public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id; // mutable so Hibernate can set it
+    private Long id;
 
     private String name;
-
-    // Default constructor required by JPA
-    public User() {
-    }
 
     public Long getId() {
         return id;
