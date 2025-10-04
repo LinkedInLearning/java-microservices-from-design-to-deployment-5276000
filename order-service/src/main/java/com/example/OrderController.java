@@ -1,4 +1,4 @@
-package com.example.order_service;
+package com.example;
 
 import org.springframework.web.bind.annotation.*;
 

@@ -1,6 +1,8 @@
-package com.example.user_service;
+package com.example;
 
 import jakarta.persistence.*;
+
+import java.util.List;
 
 @Entity
 @Table(name = "users")
@@ -8,13 +10,12 @@ public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id; // mutable so Hibernate can set it
+    private Long id;
 
     private String name;
 
-    // Default constructor required by JPA
-    public User() {
-    }
+    @Transient
+    private List<OrderDto> orders;
 
     public Long getId() {
         return id;
@@ -24,4 +25,11 @@ public class User {
         return name;
     }
 
+    public List<OrderDto> getOrders() {
+        return orders;
+    }
+
+    public void setOrders(List<OrderDto> orders) {
+        this.orders = orders;
+    }
 }

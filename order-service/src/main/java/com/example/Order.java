@@ -1,4 +1,4 @@
-package com.example.order_service;
+package com.example;
 
 import jakarta.persistence.*;
 
@@ -13,14 +13,6 @@ public class Order {
     private Long userId;
 
     private String item;
-
-    public Order() {
-    }
-
-    public Order(Long userId, String name) {
-        this.userId = userId;
-        this.item = name;
-    }
 
     public Long getId() {
         return id;
