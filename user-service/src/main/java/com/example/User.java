@@ -1,4 +1,4 @@
-package com.example.user_service;
+package com.example;
 
 import jakarta.persistence.*;
 
@@ -16,9 +16,6 @@ public class User {
 
     @Transient
     private List<OrderDto> orders;
-
-    public User() {
-    }
 
     public Long getId() {
         return id;
