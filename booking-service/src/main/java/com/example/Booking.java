@@ -13,14 +13,6 @@ public class Booking {
 
     private int roomNumber;
 
-    public Booking() {
-    }
-
-    public Booking(Long guestId, int roomNumber) {
-        this.guestId = guestId;
-        this.roomNumber = roomNumber;
-    }
-
     public Long getId() {
         return id;
     }
