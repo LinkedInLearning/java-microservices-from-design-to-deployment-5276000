@@ -1,12 +1,14 @@
 services:
   guest-service:
     build: ./guest-service
+    image: username/guest-service:v1.0.0
     ports:
       - "8080:8080"
     container_name: guest-service
 
   booking-service:
     build: ./booking-service
+    image: username/booking-service:v1.0.0
     ports:
       - "8081:8080"
     container_name: booking-service
