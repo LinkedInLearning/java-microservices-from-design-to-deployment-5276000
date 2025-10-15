@@ -2,6 +2,8 @@ package com.example;
 
 import jakarta.persistence.*;
 
+import java.util.List;
+
 @Entity
 public class Guest {
 
@@ -11,6 +13,9 @@ public class Guest {
 
     private String name;
 
+    @Transient
+    private List<BookingDto> bookings;
+
     public Long getId() {
         return id;
 
@@ -19,4 +24,11 @@ public class Guest {
         return name;
     }
 
+    public List<BookingDto> getBookings() {
+        return bookings;
+    }
+
+    public void setBookings(List<BookingDto> bookings) {
+        this.bookings = bookings;
+    }
 }
