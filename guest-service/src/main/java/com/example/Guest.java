@@ -24,6 +24,7 @@ public class Guest {
         return name;
     }
 
+    @Transient
     public List<BookingDto> getBookings() {
         return bookings;
     }
